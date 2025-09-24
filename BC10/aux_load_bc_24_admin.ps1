@@ -1,0 +1,2 @@
+Get-Module | Where-Object { $_.Name -match "Microsoft.Dynamics*" } | Remove-Module #Remove BC modules to ensure they're imported as needed
+. "C:\Program Files\Microsoft Dynamics 365 Business Central\240\Service\NavAdminTool.ps1" | Out-Null
